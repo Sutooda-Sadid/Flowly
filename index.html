@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowly | Task Management</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="page-background">
+        <div class="container">
+
+            <!-- Header -->
+            <header class="header">
+                <div class="header__top">
+                    <img src="./images/logo.png" alt="Flowly logo" class="header__logo">
+                    <button type="button" class="header__btn">✔ My Workspace</button>
+                </div>
+
+                <div class="header__content">
+                    <p class="header__date">FRIDAY, DECEMBER 11, 2026</p>
+
+                    <h1 class="header__title">
+                        Your ideas,<br>
+                        <span>Beautifully organized.</span>
+                    </h1>
+
+                    <p class="header__description">
+                        A little progress each day adds up to big results.
+                    </p>
+
+                    <div class="header__bottom">
+                        <span>Your personal task board</span>
+                        <div class="header__line"></div>
+                        <span>01 / 04</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Overview -->
+            <section class="overview">
+                <span class="overview__span">OVERVIEW</span>
+
+                <div class="overview__pro">
+                    <h3 class="overview__title">
+                        Good things take<span class="overview__span2"> focus.</span>
+                    </h3>
+
+                    <div class="overview__con">
+                        <div class="overview__item">
+                            <span class="overview__num">06</span>
+                            <span class="overview__text">Total Tasks</span>
+                        </div>
+
+                        <div class="overview__item">
+                            <span class="overview__num">02</span>
+                            <span class="overview__text">Completed</span>
+                        </div>
+
+                        <div class="overview__item">
+                            <span class="overview__num">02</span>
+                            <span class="overview__text">In Progress</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <main class="main">
+
+                <!-- Add Task Section -->
+                <section class="task">
+                    <div class="task__intro">
+                        <span class="task__icon">+</span>
+
+                        <div>
+                            <h2 class="task__title">Add a new task</h2>
+                            <p class="task__hint">
+                                What would you like to make progress on?
+                            </p>
+                        </div>
+                    </div>
+
+                    <form action="#" class="task__form">
+                        <input
+                            type="text"
+                            placeholder="Enter your task..."
+                            class="task__input"
+                        >
+
+                        <select class="task__priority">
+                            <option value="">Priority</option>
+                            <option value="low">Low</option>
+                            <option value="medium">Medium</option>
+                            <option value="high">High</option>
+                        </select>
+
+                        <input
+                            type="date"
+                            class="task__date"
+                        >
+
+                        <button type="submit" class="task__btn">
+                            Add Task
+                        </button>
+                    </form>
+                </section>
+
+                <!-- Kanban Board -->
+                <section class="board">
+
+                    <div class="board__intro">
+                        <div>
+                            <span class="board__label">YOUR WORKSPACE</span>
+                            <h2 class="board__main-title">Your tasks.</h2>
+                        </div>
+
+                        <span class="board__updated">Last updated just now</span>
+                    </div>
+
+                    <!-- To Do Column -->
+                    <div class="board__column">
+                        <div class="board__count-parent">
+                            <h2 class="board__title">To Do</h2>
+                            <span class="board__count">02</span>
+                        </div>
+
+                        <!-- Task Card 1 -->
+                        <div class="task__card">
+                            <span class="task__card-priority task__card-priority--medium">
+                                Medium Priority
+                            </span>
+
+                            <h3 class="task__heading">Learn HTML</h3>
+
+                            <p class="task__details">
+                                Practice HTML elements and build a strong structure.
+                            </p>
+
+                            <div class="task__card-flex">
+                                <p class="task__description">Due: Dec 12, 2026</p>
+                            </div>
+                        </div>
+
+                        <!-- Task Card 2 -->
+                        <div class="task__card">
+                            <span class="task__card-priority task__card-priority--high">
+                                High Priority
+                            </span>
+
+                            <h3 class="task__heading">Go to school</h3>
+
+                            <p class="task__details">
+                                Attend classes and complete your daily lessons.
+                            </p>
+
+                            <div class="task__card-flex">
+                                <p class="task__description">Due: Dec 14, 2026</p>
+                            </div>
+                        </div>
+
+                        <button type="button" class="board__add-btn">
+                            + Add another task
+                        </button>
+                    </div>
+
+                    <!-- In Progress Column -->
+                    <div class="board__column">
+                        <div class="board__count-parent">
+                            <h2 class="board__title">In Progress</h2>
+                            <span class="board__count">02</span>
+                        </div>
+
+                        <!-- Task Card 1 -->
+                        <div class="task__card">
+                            <span class="task__card-priority task__card-priority--medium">
+                                Medium Priority
+                            </span>
+
+                            <h3 class="task__heading">Build Websites</h3>
+
+                            <p class="task__details">
+                                Create beautiful websites and improve your coding skills.
+                            </p>
+
+                            <div class="task__card-flex">
+                                <p class="task__description">Due: Dec 18, 2026</p>
+                            </div>
+                        </div>
+
+                        <!-- Task Card 2 -->
+                        <div class="task__card">
+                            <span class="task__card-priority task__card-priority--low">
+                                Low Priority
+                            </span>
+
+                            <h3 class="task__heading">Build Webpages</h3>
+
+                            <p class="task__details">
+                                Practice layouts and explore new design ideas.
+                            </p>
+
+                            <div class="task__card-flex">
+                                <p class="task__description">Due: Dec 20, 2026</p>
+                            </div>
+                        </div>
+
+                        <button type="button" class="board__add-btn">
+                            + Add another task
+                        </button>
+                    </div>
+
+                    <!-- Done Column -->
+                    <div class="board__column">
+                        <div class="board__count-parent">
+                            <h2 class="board__title">Done</h2>
+                            <span class="board__count">02</span>
+                        </div>
+
+                        <!-- Task Card 1 -->
+                        <div class="task__card">
+                            <span class="task__card-priority task__card-priority--high">
+                                High Priority
+                            </span>
+
+                            <h3 class="task__heading">Learn English</h3>
+
+                            <p class="task__details">
+                                Practice English and improve your communication skills.
+                            </p>
+
+                            <div class="task__card-flex">
+                                <p class="task__description task__description--completed">
+                                    ✓ Completed
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Task Card 2 -->
+                        <div class="task__card">
+                            <span class="task__card-priority task__card-priority--low">
+                                Low Priority
+                            </span>
+
+                            <h3 class="task__heading">Email the professor</h3>
+
+                            <p class="task__details">
+                                Send an email and follow up on important details.
+                            </p>
+
+                            <div class="task__card-flex">
+                                <p class="task__description task__description--completed">
+                                    ✓ Completed
+                                </p>
+                            </div>
+                        </div>
+
+                        <button type="button" class="board__add-btn">
+                            + Add another task
+                        </button>
+                    </div>
+
+                </section>
+            </main>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer__section">
+                    <img src="./images/logo.png" alt="Flowly logo" class="footer__logo">
+                    <p class="footer__text">A little space to get things done.</p>
+                </div>
+
+                <div class="footer__section2">
+                    <p>Flowly 2026</p>
+                    <span>|</span>
+                    <p>Designed with care by Sutooda.</p>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+</body>
+</html>
