@@ -542,6 +542,43 @@ body {
 .footer__section2 p:last-child {
     color: #754477;
 }
+/* =========================
+   TASK ACTION BUTTONS
+========================= */
+
+.task__actions {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+}
+
+.task__action-btn {
+    width: 27px;
+    height: 25px;
+    border: 1px solid #eadfeb;
+    border-radius: 6px;
+    background: #fcfaff;
+    color: #754477;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.task__action-btn:hover {
+    background: #eee0f1;
+    border-color: #c69bd3;
+    transform: translateY(-2px);
+}
+
+.task__delete-btn {
+    color: #da1111;
+}
+
+.task__delete-btn:hover {
+    background: #fff0f0;
+    border-color: #da1111;
+}
 
 /* =========================
    RESPONSIVE DESIGN
