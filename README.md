@@ -17,17 +17,29 @@ Features
 - Automatic task counters
 - Dynamic rendering using JavaScript
 - Event delegation for task actions
-- Clean and responsive layout
+- Save tasks using Local Storage
+- Keep tasks after refreshing the page
+- Import five sample tasks from a public API
+- Live task search by title
+- Loading messages during API requests
+- Friendly error handling
+- Responsive layout for different screen sizes
 
 Technologies Used
 
 - HTML5
 - CSS3
-- JavaScript (DOM Manipulation, Arrays, Objects, and Event Handling)
+- JavaScript
+  - DOM Manipulation
+  - Arrays and Objects
+  - Event Handling
+  - Fetch API
+  - Async/Await
+  - Local Storage
 
 Live Demo
 
-https://flowly1-project.vercel.app/
+https://intershipf-project.vercel.app/
 
 Developer
 
@@ -35,4 +47,6 @@ Designed and developed by Sutooda Sadid.
 
 Project Status
 
-Week 2 - Interactive Kanban Board with JavaScript Completed.
+Week 3 – Completed
+
+Local Storage, API Integration, and Live Search implemented successfully.
