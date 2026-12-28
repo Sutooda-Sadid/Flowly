@@ -1,12 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Flowly | Task Management</title>
+
     <link rel="stylesheet" href="./style.css">
     <script src="./script.js" defer></script>
 </head>
+
 <body>
 
 <div class="page-background">
@@ -14,22 +18,34 @@
 
         <!-- HEADER -->
         <header class="header">
+
             <div class="header__top">
-                <img src="./images/logo.png" alt="Flowly Logo" class="header__logo">
+                <img
+                    src="./images/logo.png"
+                    alt="Flowly Logo"
+                    class="header__logo"
+                >
+
                 <button class="header__btn" type="button">
                     ✦ My Workspace
                 </button>
             </div>
 
             <div class="header__content">
-                <p class="header__date">SATURDAY, DECEMBER 19, 2026</p>
+
+                <p class="header__date" id="headerDate">
+                    SATURDAY, DECEMBER 19, 2026
+                </p>
+
                 <h1 class="header__title">
                     Your ideas,<br>
                     <span>Beautifully organized.</span>
                 </h1>
+
                 <p class="header__description">
                     A little progress each day adds up to big results.
                 </p>
+
             </div>
 
             <div class="header__bottom">
@@ -37,47 +53,69 @@
                 <div class="header__line"></div>
                 <span>01 / 04</span>
             </div>
+
         </header>
+
 
         <!-- OVERVIEW -->
         <section class="overview">
-            <span class="overview__span">A LITTLE OVERVIEW</span>
+
+            <span class="overview__span">
+                A LITTLE OVERVIEW
+            </span>
 
             <div class="overview__pro">
+
                 <h2 class="overview__title">
-                    Good Things <span class="overview__span2">take focus.</span>
+                    Good Things
+                    <span class="overview__span2">take focus.</span>
                 </h2>
 
                 <div class="overview__con">
+
                     <div class="overview__item">
-                        <span class="overview__num" id="totalTasks">06</span>
+                        <span class="overview__num" id="totalTasks">00</span>
                         <span class="overview__text">Total Tasks</span>
                     </div>
 
                     <div class="overview__item">
-                        <span class="overview__num" id="progressTasks">02</span>
+                        <span class="overview__num" id="progressTasks">00</span>
                         <span class="overview__text">In Progress</span>
                     </div>
 
                     <div class="overview__item">
-                        <span class="overview__num" id="completedTasks">02</span>
+                        <span class="overview__num" id="completedTasks">00</span>
                         <span class="overview__text">Completed</span>
                     </div>
+
                 </div>
+
             </div>
+
         </section>
+
 
         <!-- ADD TASK -->
         <section class="task">
+
             <div class="task__intro">
+
                 <div class="task__icon">+</div>
+
                 <div>
-                    <h2 class="task__title">Create a new task</h2>
-                    <p class="task__hint">Small steps lead to beautiful things.</p>
+                    <h2 class="task__title">
+                        Create a new task
+                    </h2>
+
+                    <p class="task__hint">
+                        Small steps lead to beautiful things.
+                    </p>
                 </div>
+
             </div>
 
             <form class="task__form" id="taskForm">
+
                 <input
                     type="text"
                     id="taskInput"
@@ -87,83 +125,200 @@
                 >
 
                 <select class="task__priority" id="taskPriority">
+
                     <option value="medium">Medium</option>
                     <option value="low">Low</option>
                     <option value="high">High</option>
+
                 </select>
 
-                <input type="date" class="task__date" id="taskDate">
+                <input
+                    type="date"
+                    class="task__date"
+                    id="taskDate"
+                >
 
-                <button type="submit" class="task__btn">Add Task</button>
+                <button type="submit" class="task__btn">
+                    Add Task
+                </button>
+
             </form>
+
         </section>
+
+
+        <!-- SEARCH AND IMPORT TOOLS -->
+        <section class="board-tools">
+
+            <div class="board-tools__search">
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search your tasks..."
+                    aria-label="Search tasks by title"
+                >
+
+            </div>
+
+            <button
+                type="button"
+                class="board-tools__import"
+                id="importBtn"
+            >
+                Import Sample Tasks
+            </button>
+
+            <p
+                class="import-message"
+                id="importMessage"
+                aria-live="polite"
+            ></p>
+
+        </section>
+
 
         <!-- KANBAN BOARD -->
         <section class="board" id="board">
 
             <div class="board__intro">
+
                 <div>
-                    <span class="board__label">YOUR WORKSPACE</span>
-                    <h2 class="board__main-title">Your tasks.</h2>
+                    <span class="board__label">
+                        YOUR WORKSPACE
+                    </span>
+
+                    <h2 class="board__main-title">
+                        Your tasks.
+                    </h2>
                 </div>
-                <p class="board__updated">Last Updated just now</p>
+
+                <p class="board__updated">
+                    Last Updated just now
+                </p>
+
             </div>
+
 
             <!-- TO DO -->
             <div class="board__column">
+
                 <div class="board__count-parent">
-                    <h3 class="board__title">To Do</h3>
-                    <span class="board__count" id="todoCount">02</span>
+
+                    <h3 class="board__title">
+                        To Do
+                    </h3>
+
+                    <span class="board__count" id="todoCount">
+                        00
+                    </span>
+
                 </div>
 
-                <div class="board__tasks" id="todoTasks"></div>
+                <div
+                    class="board__tasks"
+                    id="todoTasks"
+                ></div>
 
-                <button class="board__add-btn" type="button" data-focus-input>
+                <button
+                    class="board__add-btn"
+                    type="button"
+                    data-focus-input
+                >
                     + Add another task
                 </button>
+
             </div>
+
 
             <!-- IN PROGRESS -->
             <div class="board__column">
+
                 <div class="board__count-parent">
-                    <h3 class="board__title">In Progress</h3>
-                    <span class="board__count" id="doingCount">02</span>
+
+                    <h3 class="board__title">
+                        In Progress
+                    </h3>
+
+                    <span class="board__count" id="doingCount">
+                        00
+                    </span>
+
                 </div>
 
-                <div class="board__tasks" id="doingTasks"></div>
+                <div
+                    class="board__tasks"
+                    id="doingTasks"
+                ></div>
 
-                <button class="board__add-btn" type="button" data-focus-input>
+                <button
+                    class="board__add-btn"
+                    type="button"
+                    data-focus-input
+                >
                     + Add another task
                 </button>
+
             </div>
+
 
             <!-- COMPLETED -->
             <div class="board__column">
+
                 <div class="board__count-parent">
-                    <h3 class="board__title">Done</h3>
-                    <span class="board__count" id="doneCount">02</span>
+
+                    <h3 class="board__title">
+                        Done
+                    </h3>
+
+                    <span class="board__count" id="doneCount">
+                        00
+                    </span>
+
                 </div>
 
-                <div class="board__tasks" id="doneTasks"></div>
+                <div
+                    class="board__tasks"
+                    id="doneTasks"
+                ></div>
 
-                <button class="board__add-btn" type="button" data-focus-input>
+                <button
+                    class="board__add-btn"
+                    type="button"
+                    data-focus-input
+                >
                     + Add another task
                 </button>
+
             </div>
 
         </section>
 
+
         <!-- FOOTER -->
         <footer class="footer">
+
             <div class="footer__section">
-                <img src="./images/logo.png" alt="Flowly Logo" class="footer__logo">
-                <p class="footer__text">A little progress every day.</p>
+
+                <img
+                    src="./images/logo.png"
+                    alt="Flowly Logo"
+                    class="footer__logo"
+                >
+
+                <p class="footer__text">
+                    A little progress every day.
+                </p>
+
             </div>
 
             <div class="footer__section2">
+
                 <p>Made with care</p>
                 <p>© 2026 Flowly</p>
+
             </div>
+
         </footer>
 
     </main>
